@@ -1,0 +1,33 @@
+/* === Estilo geral da página === */
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url('https://lh3.googleusercontent.com/drive-storage/AJQWtBPKdK4L9wLaOwtRwmWwpG9SXuSLf6sQ-JXbAsTfQ6JRaeJjxh__INWUkNbsGDENXIGA2OmwR_O-r6ZL7j1iAIQApdZwhJyUY0wM2tkBbB6ueKJjIA=w2560-h991?auditContext=forDisplay') no-repeat center center fixed;
+  background-size: cover;
+  overflow: hidden;
+}
+
+/* === Planeta Terra === */
+.terra {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  background: url('https://lh3.googleusercontent.com/drive-storage/AJQWtBM005QJ-GhcuJZokN389Rts3_1AtfLv8-j745LGY2C_-eX3XVyKyNNDUl78WzSXZ_z-QwS21A0mZNbN37ISKoX6rvzdDdYh-j9XlhwTe7BGT_Om-Q=w2560-h991?auditContext=forDisplay');
+  background-size: cover;
+  box-shadow: inset -20px 0 40px rgba(0, 0, 0, 0.6),
+              0 0 60px rgba(0, 0, 0, 0.8);
+  animation: rotacao 10s linear infinite;
+}
+
+/* === Animação de rotação === */
+@keyframes rotacao {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: -1000px 0;
+  }
+}
